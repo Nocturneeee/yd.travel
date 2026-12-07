@@ -92,9 +92,12 @@ background-size:cover;background-position:center}
 .map svg.dots{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
 .mp{position:absolute;left:0;top:220px;width:100%;height:540px}
 /* how */
-.how{padding:100px var(--pad)}
+.how{padding:100px var(--pad);border-top:1px solid var(--line)}
 .how-t{display:grid;grid-template-columns:1fr 1fr;align-items:start;margin-bottom:70px}.how-t p{color:var(--mut);font-size:19px;font-weight:500;max-width:20em;padding-left:20px}.how-t h2{font-size:clamp(48px,5.6vw,88px)}
-.how-g{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.how-g{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.how-g>div{padding:40px var(--pad);border-right:1px solid var(--line)}
+.how-g>div:first-child{padding-left:0}
+.how-g>div:last-child{border-right:0;padding-right:0}
 .how-g svg{width:62px;height:62px;stroke:#fff;fill:none;stroke-width:1.6}.how-g .n{font-size:12px;color:var(--mut);font-weight:600;vertical-align:top}
 .how-g h3{font-size:19px;font-weight:600;letter-spacing:-.03em;margin:150px 0 14px;line-height:1.2}.how-g p{color:var(--mut);font-size:18px;font-weight:500;max-width:11em;line-height:1.2}
 .banner{margin:100px var(--pad) 0;height:390px;background-size:cover;background-position:center;background-image:url('https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1600&q=80')}
@@ -114,7 +117,7 @@ footer{padding:70px var(--pad) 0}
 @media(max-width:1000px){
 .nav-r a:not(.ex){display:none}.nav-r .ex{margin-left:0}
 .head,.feat-h,.how-t,.about,.ft{grid-template-columns:1fr}
-.feat-h p,.how-t p{padding-left:0}.grid3,.cards,.how-g{grid-template-columns:1fr}.grid3>div{border-right:0;border-bottom:1px solid var(--line)}
+.feat-h p,.how-t p{padding-left:0}.grid3,.cards,.how-g{grid-template-columns:1fr}.grid3>div,.how-g>div{border-right:0;border-bottom:1px solid var(--line);padding:24px 0}
 .card{grid-template-columns:1fr;border-right:0}.card .img{order:-1}
 .steps{grid-template-columns:1fr 1fr}.steps>div{min-height:200px}.steps>div:first-child{grid-column:1/-1;min-height:0}
 .how-g h3{margin-top:30px}
